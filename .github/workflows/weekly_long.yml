@@ -25,9 +25,11 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python long_video.py
       - name: Save Long Topic History
-        run: |
+        run: |       
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add long_history.txt
           git commit -m "Update US long history" || exit 0
+          git pull --rebase
           git push
+          
