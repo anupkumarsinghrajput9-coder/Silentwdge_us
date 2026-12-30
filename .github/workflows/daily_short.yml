@@ -30,4 +30,6 @@ jobs:
           git config --local user.name "GitHub Action"
           git add history.txt
           git commit -m "Update US short history" || exit 0
+          git pull --rebase
           git push
+          
