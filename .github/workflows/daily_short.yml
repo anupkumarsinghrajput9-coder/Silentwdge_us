@@ -32,4 +32,3 @@ jobs:
           git commit -m "Update US short history" || exit 0
           git pull --rebase
           git push
-          
